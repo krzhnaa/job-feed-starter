@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fresher Jobs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <h1>Fresher Jobs</h1>
+      <p>Entry-level openings, de-duplicated and sorted by date.</p>
+    </div>
+  </header>
+
+  <div class="bar">
+    <div class="wrap filters">
+      <input id="q" type="search" placeholder="Search job title" aria-label="Search job title" autocomplete="off">
+      <select id="city" aria-label="City"><option value="">All cities</option></select>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <p id="count" class="count">Loading...</p>
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty" hidden>No jobs match your filters.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
